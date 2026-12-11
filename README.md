@@ -14,5 +14,5 @@ appear in the navigation under Apps.
 ![Astra explore](src/img/explore.png)
 
 ## Other resources
-* [Getting started with development](.github/CONTRIBUTING.md#getting-started-with-development)
+* [Getting started with development](CONTRIBUTING.md#getting-started-with-development)
 * [Astra documentation](https://slackhq.github.io/astra/overview.html)
